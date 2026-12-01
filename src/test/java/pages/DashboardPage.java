@@ -27,7 +27,7 @@ public class DashboardPage {
         driver.findElement(dashboardHeader_xpath).isDisplayed();
     }
 
-    public void clickMenuButton(){
+    public void clickMenuButton (){
         driver.findElement(menu_xpath).click();
     }
 
